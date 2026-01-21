@@ -1,0 +1,12 @@
+{
+  "name": "silent-solver-nl",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "sdwck",
+  "type": "commonjs",
+  "main": "background.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}

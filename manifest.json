@@ -1,0 +1,58 @@
+{
+    "manifest_version": 3,
+    "name": "Silent Solver NL",
+    "version": "1.0",
+    "permissions": [
+        "activeTab",
+        "scripting"
+    ],
+    "host_permissions": [
+        "https://api.groq.com/*"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "content_scripts": [
+        {
+            "matches": [
+                "<all_urls>"
+            ],
+            "js": [
+                "content.js"
+            ]
+        }
+    ],
+    "commands": {
+        "solve_click": {
+            "suggested_key": {
+                "default": "Alt+1",
+                "mac": "Alt+1"
+            },
+            "description": "Auto Click Options"
+        },
+        "solve_show": {
+            "suggested_key": {
+                "default": "Alt+2",
+                "mac": "Alt+2"
+            },
+            "description": "Show Page Answer"
+        },
+        "solve_selection": {
+            "suggested_key": {
+                "default": "Alt+3",
+                "mac": "Alt+3"
+            },
+            "description": "Selection or Hover Answer"
+        },
+        "toggle_view": {
+            "suggested_key": {
+                "default": "Alt+4",
+                "mac": "Alt+4"
+            },
+            "description": "Toggle Answer Visibility"
+        },
+        "switch_model": {
+            "description": "Switch Model"
+        }
+    }
+}
